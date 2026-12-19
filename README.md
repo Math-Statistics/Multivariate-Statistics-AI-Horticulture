@@ -47,3 +47,7 @@ diseño de experimentos.
 Mauricio Maguiña Melgar
 
 Matemática Aplicada | Estadística Aplicada | Ciencia de Datos | Inteligencia Artificial
+
+Email: 
+- ma.maguinam@up.edu.pe
+- mmmelgar@lamolina.edu.pe
