@@ -13,7 +13,16 @@ Repositorio académico orientado a la aplicación de métodos estadísticos mult
 ## Contenido
 
 - Módulo 1: Introducción al dato agronómico y a la lógica del análisis multivariado.
-- Módulo 2. Estadística básica y preprocesamiento de datos agronómicos
+- Módulo 2. Estadística básica y preprocesamiento de datos agronómicos.
+- Módulo 3. Exploración multivariada inicial y visualización de patrones 
+- Módulo 4. Técnicas de interdependencia I: Análisis de Componentes Principales (PCA) 
+- Módulo 5. Técnicas de interdependencia II: FA, clúster, MDS y reducción moderna 
+- Módulo 6. Técnicas de dependencia I: regresión múltiple, regresión logística, MANOVA y 
+diseño de experimentos.
+- Módulo 7. Técnicas de dependencia II: LDA, PLS-R y PLS-DA 
+- Módulo 8. Modelos de dependencia avanzada: SEM, CFA y path analysis 
+- Módulo 9. Correlación agronómica aplicada y análisis sintético de sensores, espacio y tiempo 
+- Módulo 10. Inteligencia artificial aplicada: modelos clásicos versus machine learning  
 
 ## Herramientas computacionales
 
