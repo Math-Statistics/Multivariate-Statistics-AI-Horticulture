@@ -13,6 +13,7 @@ Repositorio académico orientado a la aplicación de métodos estadísticos mult
 ## Contenido
 
 - Módulo 1: Introducción al dato agronómico y a la lógica del análisis multivariado.
+- Módulo 2. Estadística básica y preprocesamiento de datos agronómicos
 
 ## Herramientas computacionales
 
