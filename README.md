@@ -21,6 +21,7 @@ Repositorio académico orientado a la aplicación de métodos estadísticos mult
 - RStudio
 - Visual Studio Code
 - Jupyter Notebook
+- Google Colab
 - Consensus AI
 
 ## Recursos académicos
