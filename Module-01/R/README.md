@@ -1,4 +1,4 @@
-# RStudio — Módulo 1
+# RStudio & Python — Módulo 1
 
 ## Caso práctico 1: Análisis de datos agronómicos
 
@@ -7,8 +7,9 @@
 - R
 - RStudio
 - R Markdown
+- Python: Google Colab & Visual Studio Code
 
-### Paquetes utilizados
+### Paquetes utilizados en R:
 
 - readxl
 - dplyr
@@ -18,6 +19,13 @@
 - corrplot
 - rmarkdown
 - knitr
+
+### Paquetes utilizados en Python:
+
+- Pandas
+- Numpy
+- Matplotlib
+- Seaborn
 
 ### Contenidos
 
