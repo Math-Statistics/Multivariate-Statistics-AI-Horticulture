@@ -33,6 +33,7 @@ diseño de experimentos.
 - Jupyter Notebook
 - Google Colab
 - Consensus AI
+- Gemini Notebook
 
 ## Recursos académicos
 
